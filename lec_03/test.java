@@ -1,6 +1,7 @@
 class Main{
     public static void main(String[] args)
     {
-        System.out.println('a'>'c');
+        int r = 12345%10;
+        System.out.println(r);
     }
 }
